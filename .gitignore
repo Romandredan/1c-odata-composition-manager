@@ -1,0 +1,45 @@
+# Секреты и локальное окружение
+.env
+.env.*
+!.env.example
+
+# Артефакты сборки/запуска
+build/
+out/
+dist/
+
+# Служебные файлы 1С/EDT
+ConfigDumpInfo.xml
+
+# Сборки 1С: бинарники не коммитим, кроме явно публикуемых релизов в releases/
+*.epf
+*.cf
+*.cfu
+*.cfe
+!releases/*.epf
+
+# Временные информационные базы сборки
+tmp-infobase/
+
+# OS
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# Логи
+*.log
+logs/
+
+# Кэш и временные
+*.bak
+*.tmp
+~$*
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Локальная обвязка агентов
+.claude/
+.serena/
