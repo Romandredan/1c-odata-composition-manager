@@ -25,7 +25,8 @@
 
 ## Установка
 
-Готовая сборка — [`releases/НастройкаСоставаOData.epf`](releases/).
+Готовая сборка — на странице [Releases](https://github.com/Romandredan/1c-odata-composition-manager/releases/latest),
+она же в репозитории: [`releases/НастройкаСоставаOData.epf`](releases/).
 
 Два способа подключения:
 
